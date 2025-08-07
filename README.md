@@ -191,7 +191,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- **Email**: support@formlyai.com
+- **Email**: hi@offlyn.ai
 - **Documentation**: [docs.formlyai.com](https://docs.formlyai.com)
 - **Issues**: [GitHub Issues](https://github.com/rahulraonatarajan/formly-offline-ai/issues)
 
