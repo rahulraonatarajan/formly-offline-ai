@@ -50,7 +50,7 @@ Formly AI is a cross-platform React Native app that helps you fill out any form 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/formly-offline-ai.git
+   git clone https://github.com/rahulraonatarajan/formly-offline-ai.git
    cd formly-offline-ai
    ```
 
@@ -193,7 +193,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - **Email**: support@formlyai.com
 - **Documentation**: [docs.formlyai.com](https://docs.formlyai.com)
-- **Issues**: [GitHub Issues](https://github.com/yourusername/formly-offline-ai/issues)
+- **Issues**: [GitHub Issues](https://github.com/rahulraonatarajan/formly-offline-ai/issues)
 
 ## 🔮 Roadmap
 
@@ -208,4 +208,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Formly AI** - Making form filling accessible to everyone, everywhere. 🌍 
+**Formly AI** - Making form filling accessible to everyone, everywhere. 🌍
