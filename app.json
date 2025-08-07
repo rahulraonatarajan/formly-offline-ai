@@ -1,29 +1,52 @@
 {
   "expo": {
-    "name": "formly-offline-ai",
+    "name": "Formly AI",
     "slug": "formly-offline-ai",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
+    "description": "Your AI-powered form assistant that helps you fill out any form — anywhere in the world. Features offline AI, multilingual support, and accessibility features.",
+    "primaryColor": "#2563EB",
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#2563EB"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.formlyai.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera to scan forms and documents for AI-powered assistance.",
+        "NSPhotoLibraryUsageDescription": "This app accesses your photo library to select forms and documents for processing.",
+        "NSMicrophoneUsageDescription": "This app uses the microphone for voice prompts and accessibility features.",
+        "NSSpeechRecognitionUsageDescription": "This app uses speech recognition for voice input and accessibility features."
+      }
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#2563EB"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.formlyai.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id-here"
+      }
     }
   }
 }
